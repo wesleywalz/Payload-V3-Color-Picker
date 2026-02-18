@@ -2,7 +2,7 @@
 
 I have seen almost no quick documentation on how to properly add a simple color picker so I am just going to drop the code I made to help the community. I will not maintain this file. This is just what works on my current version: `3.47.0`.
 
-Two quick, easy files.
+Three quick, easy files.
 
 
 ## ColorPicker.tsx 
